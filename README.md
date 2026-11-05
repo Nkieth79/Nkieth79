@@ -1,18 +1,22 @@
 # Hi, I'm Ntsako Matjokane
 
-🎓 Final-year Diploma in Computer Systems Engineering @ TUT  
-🔧 Focus: PLC Programming, Automation, Embedded Systems, AI  
-📅 Available for 12-month WIL from August 2027  
+🎓 Diploma in Computer Systems Engineering @ TUT, final year in 2027
+🔧 Focus: PLC Programming, Automation, Embedded Systems, AI
+📫 keithntsako@gmail.com
 
 ## Skills
-- **PLC & Control**: Ladder Logic, Digital Process Control
-- **Hardware**: Logic Design, Microcontrollers
-- **AI & Robotics**: Autonomous Agents, Pathfinding
-- **Languages**: C++, Python, Assembly
 
-## Current Projects
-- PLC-Based Control System (PLC216D)
-- Artificial Intelligence Applications (ARI216D)
+- **PLC and Control:** Ladder Logic, Digital Process Control
+- **Hardware:** Logic Design, Microcontrollers
+- **AI:** Autonomous Agents (sorting agent)
+- **Languages:** C++, Python, Assembly
+- **Tools:** Visual Studio, SQL Server LocalDB, Git and GitHub
+
+## Projects
+
+- **SupermarketPOS:** C++ Windows Forms point-of-sale system with SQL Server LocalDB
+- **Sorting Agent:** built for Artificial Intelligence Applications (ARI216D)
 
 ## Connect With Me
-📫 keithntsako@gmail.com
+
+keithntsako@gmail.com
