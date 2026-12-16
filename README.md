@@ -14,9 +14,11 @@
 
 ## Projects
 
-- **SupermarketPOS:** C++ Windows Forms point-of-sale system with SQL Server LocalDB
-- **Sorting Agent:** built for Artificial Intelligence Applications (ARI216D)
+### Projects
 
+- **SupermarketPOS**: C++ Windows Forms point-of-sale system with SQL Server LocalDB
+- **securebank-system**: C# client-server banking system with multi-threaded TCP server, WPF client, and SQL Server persistence
+- **Sorting Agent**: built for Artificial Intelligence Applications (ARI216D)
 ## Connect With Me
 
 keithntsako@gmail.com
