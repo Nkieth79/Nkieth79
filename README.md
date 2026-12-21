@@ -1,6 +1,6 @@
 # Hi, I'm Ntsako Matjokane
 
-🎓 Computer Systems Engineering student @ TUT (Final Year) | PLC, Automation, Embedded Systems & AI | C++, C#, Python | Seeking WIL / Internship opportunities (Available mid-2027)
+🎓 Diploma in Computer Systems Engineering student @ TUT (Final Year) | PLC, Automation, Embedded Systems & AI | C++, C#, Python | Seeking WIL / Internship opportunities (Available mid-2027)
 📧 [keithntsako@gmail.com](mailto:keithntsako@gmail.com)
 
 ## Skills
