@@ -19,5 +19,6 @@
 - [**terrain-generation**](https://github.com/Nkieth79/terrain-generation): Unity C# procedural terrain generator using the Diamond-Square algorithm with dynamic ball repositioning
 
 ## Connect With Me
-
-[keithntsako@gmail.com](mailto:keithntsako@gmail.com)
+- 📧 [keithntsako@gmail.com](mailto:keithntsako@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/ntsako-matjokane)
+- 📸 [Instagram](https://instagram.com/nkieth_ntsako)
